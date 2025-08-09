@@ -1,0 +1,84 @@
+body{
+    background-color: rgb(12, 18, 42);
+    color: white;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+h1{
+    background-color: rgb(98, 102, 114);
+    padding: 30px;
+    margin: 10px;
+    border-radius: 7px;
+}
+h2{
+    font-size: 25px;
+}
+.bottom {
+          margin: 0px 50px;
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        }
+        .bottom h1{
+          color: white;
+        }
+        .bottom button{
+          background-color: rgb(108, 96, 96);
+          color: rgb(255, 255, 255);
+          padding: 10px;
+          border-radius: 15px;
+          border: none;
+          cursor: pointer;
+        }
+        .bottom button a{
+          text-decoration: none;
+          color: white;
+        }
+        .bottom button:hover{
+          color: rgb(255, 255, 255);
+          background-color: rgb(255, 0, 0);
+          opacity: .7;
+          transform: scale(1.1);
+        }
+
+.btn{
+    background-color: rgb(59, 65, 80);
+    border: none;
+    width: 1800px;
+    height: 90px;
+;
+    border-radius: 5px;
+    font-size: 30px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+
+}
+.container{
+    background-color: rgb(58, 58, 78);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 3px;
+    width: 300px;
+    height: 180px;
+    display: flex;
+}
+button{
+    border: none;
+    border-radius: 5px;
+}
+.card{
+    font-size: 13px;
+    
+
+}
+main{display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    margin: 0 auto;
+
+
+}
